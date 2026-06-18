@@ -1,0 +1,4 @@
+Build a ci-cd pipeline to control the workflow of the application
+Manage the pipeline from breakage
+Monitor the pipeline
+Test and deploy
