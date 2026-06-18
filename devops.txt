@@ -1,0 +1,14 @@
+Devops engineer
+cloud engineer
+aws cloud
+ci-cd pipeline build
+jenkins
+github actions
+kubernetes
+docker
+ansible
+terraform
+gen ai
+devsecops
+aiops
+
